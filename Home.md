@@ -12,6 +12,8 @@ To begin with, it is important to post these documents which help to clarify the
 
 ### [Project Proposal](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/wiki/Project-Proposal)
 
+### [Project Requirements Document](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/wiki/Project-Requirements-Document) 
+
 ---
 
 [Return to Repository Index](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse)
