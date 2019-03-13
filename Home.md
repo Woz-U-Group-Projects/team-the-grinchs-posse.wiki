@@ -10,7 +10,7 @@ that we found useful in realizing the project, etc.
 
 To begin with, it is important to post these documents which help to clarify the project:
 
-### [Project Proposal](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/wiki/Project_Proposal)
+### [Project Proposal](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/wiki/Project Proposal)
 
 ---
 
