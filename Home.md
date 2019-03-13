@@ -2,7 +2,15 @@
 
 ## Team: The Grinch&apos;s Posse
 
-This is a stub page for further team development on the project wiki.
+The working title for our project is **Gift Wish List**. Obviously, we will probably want to
+brainstorm a more catchy title before we demo the project.
+
+As we progress, we will document how the app is constructed, any informative articles or tutorials
+that we found useful in realizing the project, etc.
+
+To begin with, it is important to post these documents which help to clarify the project:
+
+### [Project Proposal](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/wiki/Project_Proposal)
 
 ---
 
