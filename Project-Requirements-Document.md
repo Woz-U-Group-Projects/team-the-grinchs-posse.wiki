@@ -181,4 +181,4 @@ in software usability and a comfortable user experience.
 
 ---
 
-[Return to Wiki Home](https://github.com/Woz-U-Group-Projects/team-the-grinchs/posse/wiki)
+[Return to Wiki Home](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/wiki)
