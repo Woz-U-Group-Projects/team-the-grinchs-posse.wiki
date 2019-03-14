@@ -178,3 +178,7 @@ and authorization.
 In a project of this relative complexity, we will very possibily need to make several
 mid-course adjustments, triaging where necessary to achieve the best possible outcome
 in software usability and a comfortable user experience.
+
+---
+
+[Return to Wiki Home](https://github.com/Woz-U-Group-Projects/team-the-grinchs/posse/wiki)
