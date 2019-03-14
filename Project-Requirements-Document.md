@@ -1,5 +1,7 @@
 # Gift Wish List (working title)
 
+### by Robert Hieger
+
 ## Executive Summary
 
 **The Grinch's Posse** team arrived at the decision to create an application
