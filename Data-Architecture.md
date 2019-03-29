@@ -13,10 +13,6 @@ The Entity Relationship Diagram (ERD) below is a first rendering and subject to 
 
 ## A FEW NOTES ABOUT THE DIAGRAM:
 
-1. One point of uncertainty to be addressed concerns the inclusion of the password in the User table.
-It is considered unacceptable to store plain text passwords in a database. Rather application of a
-hash and salting are recommended. It is, as of yet, unclear to me how to implement this in a database.
-
 1. The notation **PK** in the top column of every entity (table) stands for **primary key**, i.e. the primary
 index for the table, and the column that uniquely identifies a row.
 
