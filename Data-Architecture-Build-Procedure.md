@@ -24,8 +24,14 @@ Head to the downloads page for the current Community Edition Server for Windows:
 Here you will see the download options shown in Fig. 1 below.
 
 ![MySQL Windows Installer Download Page](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/blob/00c515ca7aee11cfc95b9e628d4b46a53b8a6639/Screen%20Shot%202019-04-07%20at%2012.40.42%20PM.png)
-**Fig 1: MySQL Windows Download Page**
+**Fig. 1: MySQL Windows Download Page**
 
+The downloads page gives you 2 options. The top one is a web-based installer. Probably this one is best
+suited to users with a speedy internet connection. The full download is over 320MB. The second option is
+a full MSI (Microsoft Installer) of the entire package, weighing in currently at 324.3MB.
+
+I would recommend using the second option as install will likely proceed at least somewhat faster. And
+in the final analysis, you can always delete the MSI after you perform the installation.
 ---
 
 [Return to Wiki Home](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/wiki)
