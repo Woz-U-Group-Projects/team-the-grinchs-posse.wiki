@@ -56,6 +56,14 @@ had to be changed to another number. If you have not installed MySQL before, you
 ![Configuration options](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/blob/82a477260a60257acef0c865bf4eee30e04512f2/Screen%20Shot%202019-04-07%20at%201.32.47%20PM.png) 
 **Fig. 4: Setting Configuration Options**
 
+4. On the next dialog box shown in Fig. 5, you are given the option of which authentication protocol to use
+with MySQL. Due to incompatibilities with **Sequelize*, **make sure** to select **Use Legacy Authentication
+Method (Retain MySQL 5.x Compatibility).
+
+![Authentication protocol selection screen.](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/blob/3d318c819057f02e6d61e4b23273978add5c752e/Screen%20Shot%202019-04-07%20at%202.16.53%20PM.png)
+**Fig 5: Selection of Authentication Protocol**
+
+
 ---
 
 [Return to Wiki Home](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/wiki)
