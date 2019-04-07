@@ -28,7 +28,7 @@ Here you will see the download options shown in Fig. 1 below.
 
 The downloads page gives you 2 options. The top one is a web-based installer. Probably this one is best
 suited to users with a speedy internet connection. The full download is over 320MB. The second option is
-a full MSI (Microsoft Installer) of the entire package, weighing in currently at 324.3MB.
+a full MSI (Microsoft Installer) of the entire package, weighing in currently at 324.3MB.  
 
 I would recommend using the second option as install will likely proceed at least somewhat faster. And
 in the final analysis, you can always delete the MSI after you perform the installation.
