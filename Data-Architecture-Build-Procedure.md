@@ -24,7 +24,6 @@ Head to the downloads page for the current Community Edition Server for Windows:
 Here you will see the download options shown in Fig. 1 below.
 
 ![MySQL Windows Installer Download Page](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/blob/00c515ca7aee11cfc95b9e628d4b46a53b8a6639/Screen%20Shot%202019-04-07%20at%2012.40.42%20PM.png)
-
 **Fig 1: MySQL Windows Download Page**
 
 ---
