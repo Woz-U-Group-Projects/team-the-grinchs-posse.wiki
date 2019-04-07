@@ -16,7 +16,7 @@ To begin with, it is important to post these documents which help to clarify the
 
 ### [Data Architecture: ERD](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/wiki/Data-Architecture)
 
-### [Data Architecture: Build Procedure Followed]()
+### [Data Architecture: Build Procedure Followed](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/wiki/Data-Architecture-Build-Procedure)
 
 ---
 
