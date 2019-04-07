@@ -37,7 +37,8 @@ in the final analysis, you can always delete the MSI after you perform the insta
 is best to select the **Developer Default** installation option, as shown in Fig. 2.
 
 ![Choosing Installation Options on Windows](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/blob/166ac17b0f688f1abde6793c460359c887c0f29f/Screen%20Shot%202019-04-07%20at%201.10.16%20PM.png)
-**Fig 2: Choosing MySQL Install Option**
+**Fig 2: Choosing MySQL Install Option** 
+
 ---
 
 [Return to Wiki Home](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/wiki)
