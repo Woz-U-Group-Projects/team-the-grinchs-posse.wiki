@@ -32,6 +32,7 @@ a full MSI (Microsoft Installer) of the entire package, weighing in currently at
 
 I would recommend using the second option as install will likely proceed at least somewhat faster. And
 in the final analysis, you can always delete the MSI after you perform the installation.
+
 ---
 
 [Return to Wiki Home](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/wiki)
