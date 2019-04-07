@@ -7,7 +7,7 @@ operations, I felt it important to make a basic analysis of the data architectur
 
 The Entity Relationship Diagram (ERD) below is a first rendering and subject to change and/or triage.
 
-![Gift Wish List ERD](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/blob/7548b7c3390e923d290997cdb609f651435c45af/gift-wish-list-erd-v6.png)
+![Gift Wish List ERD](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/blob/bfd46f5ff7ee550e69cc063621195fe4bdea7e17/gift-wish-list-erd-v7.png)
 
 ---
 
