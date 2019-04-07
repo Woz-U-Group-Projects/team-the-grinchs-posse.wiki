@@ -49,7 +49,9 @@ you will need to select the bottom Visual C++ Redistributable package.
 
 3. After following the directions in the installer, at the completion of installation, you will see the
 dialog box shown in Fig. 4. Here you choose configuration options. You should make sure your configuration
-options look like those below, with one exception.
+options look like those below. **NOTE THE WARNING ICON NEXT TO Port Number:** This warning is there only
+for the source of this screenshot because that port number was used on thee system in question. It therefore
+had to be changed to another number. If you have not installed MySQL before, you should not see this icon.
 
 ![Configuration options](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/blob/82a477260a60257acef0c865bf4eee30e04512f2/Screen%20Shot%202019-04-07%20at%201.32.47%20PM.png) 
 **Fig. 4: Setting Configuration Options**
