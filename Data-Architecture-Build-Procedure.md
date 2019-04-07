@@ -63,6 +63,13 @@ Method (Retain MySQL 5.x Compatibility).
 ![Authentication protocol selection screen.](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/blob/3d318c819057f02e6d61e4b23273978add5c752e/Screen%20Shot%202019-04-07%20at%202.16.53%20PM.png)
 **Fig 5: Selection of Authentication Protocol**
 
+5. On the next dialog box of importance, shown in Fig. 6, you will see a name chosen by default for the
+service that Windows will run at startup to launch the MySQL server. If you prefer to manually start the
+server only when you need it, simply uncheck the checkbox that says **Start the MySQL Server at
+System Startup.**
+
+![System Service dialog box](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/blob/72e4abd51b6d57f20ffe8b108173e301b0a2ddde/Screen%20Shot%202019-04-07%20at%203.40.02%20PM.png)
+**Fig. 6: Decide Whether MySQL will launch at system startup**
 
 ---
 
