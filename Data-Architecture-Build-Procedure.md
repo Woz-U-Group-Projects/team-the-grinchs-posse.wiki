@@ -19,7 +19,7 @@ on both **Windows** and **MacOS** due to our heterogenous development environmen
 
 1. Head to the downloads page for the current Community Edition Server for Windows:
 
-[Version 8 Windows Installer](https://dev.mysql.com/downloads/windows/installer/8.0.html)
+   [Version 8 Windows Installer](https://dev.mysql.com/downloads/windows/installer/8.0.html)
 
 ---
 
