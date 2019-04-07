@@ -15,11 +15,15 @@ has a new authentication protocol based on SSH that it does not support, special
 the **MySQL** installer to use the older **MySQL** native authentication protocol. I will cover installation
 on both **Windows** and **MacOS** due to our heterogenous development environment.
 
-### How to Install and Configure MySQL on Windows
+#### How to Install and Configure MySQL on Windows
 
-1. Head to the downloads page for the current Community Edition Server for Windows:
+Head to the downloads page for the current Community Edition Server for Windows:
 
-   [Version 8 Windows Installer](https://dev.mysql.com/downloads/windows/installer/8.0.html)
+[Version 8 Windows Installer](https://dev.mysql.com/downloads/windows/installer/8.0.html)
+
+Here you will see the download options shown in Figure 1 below.
+
+![MySQL Windows Installer Download Page](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/blob/00c515ca7aee11cfc95b9e628d4b46a53b8a6639/Screen%20Shot%202019-04-07%20at%2012.40.42%20PM.png)
 
 ---
 
