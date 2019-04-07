@@ -33,8 +33,8 @@ a full MSI (Microsoft Installer) of the entire package, weighing in currently at
 I would recommend using the second option as install will likely proceed at least somewhat faster. And
 in the final analysis, you can always delete the MSI after you perform the installation.
 
-Here is some further sample text to test out formatting error.
-
+1.  **Run the installer.** You will be presented with several installation options. For our purposes, it
+is best to select the **Developer Default** installation option.
 ---
 
 [Return to Wiki Home](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/wiki)
