@@ -15,6 +15,10 @@ has a new authentication protocol based on SSH that it does not support, special
 the **MySQL** installer to use the older **MySQL** native authentication protocol. I will cover installation
 on both **Windows** and **MacOS** due to our heterogenous development environment.
 
+### How to Install and Configure MySQL on Windows
+
+1. Head to the downloads page for the current Community Edition Server for Windows:
+
 ---
 
 [Return to Wiki Home](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/wiki)
