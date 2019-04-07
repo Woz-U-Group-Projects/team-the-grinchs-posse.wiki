@@ -44,7 +44,8 @@ dialog box shown in Fig. 3. Here, if you are using a 64-bit version (x64) of Win
 to choose the top Visual C++ Redistributable package. If you are using a 32-bit version of Windows,
 you will need to select the bottom Visual C++ Redistributable package.
 
-
+![Install necessary Visual C++ Redistributable Dependency](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/blob/c8bea0e8f5c09603f393aa6c590ae6bd2073b82e/Screen%20Shot%202019-04-07%20at%201.17.21%20PM.png)
+**Fig 3: Installing Visual C++ Redistributable**
 
 ---
 
