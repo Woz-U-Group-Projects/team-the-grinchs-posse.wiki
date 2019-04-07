@@ -10,6 +10,11 @@ document the process I followed here for the rest of the team.
 
 ### Installation of MySQL RDBMS Server Engine
 
+Because we are using the **Sequelize ORM** for object relational modeling of the database, and **MySQL v8.x**
+has a new authentication protocol based on SSH that it does not support, special care is needed to tell
+the **MySQL** installer to use the older **MySQL** native authentication protocol. I will cover installation
+on both **Windows** and **MacOS** due to our heterogenous development environment.
+
 ---
 
 [Return to Wiki Home](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/wiki)
