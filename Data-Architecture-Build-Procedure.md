@@ -80,7 +80,8 @@ installation. None of the radio buttons need be selected. You can simply click o
 7. As seen in Fig. 8 below, after you press the **Execute** button, the installer proceeds through all
 the steps of the configuration button, and finally you should click the **Finish** button shown below.
 
-
+![Click the Finish button.](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/blob/510db2fda12569875cafe52905af707e4962ccf8/Screen%20Shot%202019-04-07%20at%2010.07.46%20PM.png)
+**Fig. 8: Click the Finish button**
 
 ---
 
