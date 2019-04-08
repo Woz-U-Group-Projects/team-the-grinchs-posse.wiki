@@ -129,7 +129,7 @@ I would recommend using the first installer, the DMG installer, rather than the 
 When you click the download button for the DMG installer, you will be routed to the signup page shown in
 Fig. 2-2.
 
-![MySQL User Signup Page.](Screen Shot 2019-04-08 at 12.37.35 AM.png)
+![MySQL User Signup Page.](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/blob/e2a6ca016ccc8af0f66ea06c1dd9311a874cc855/Screen%20Shot%202019-04-08%20at%2012.37.35%20AM.png)  
 **Fig. 2-2: MySQL User Signup/Download**
 
 ---
