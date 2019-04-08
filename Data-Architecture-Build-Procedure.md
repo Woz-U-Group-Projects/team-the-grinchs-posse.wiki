@@ -132,6 +132,10 @@ Fig. 2-2.
 ![MySQL User Signup Page.](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/blob/e2a6ca016ccc8af0f66ea06c1dd9311a874cc855/Screen%20Shot%202019-04-08%20at%2012.37.35%20AM.png)  
 **Fig. 2-2: MySQL User Signup/Download**
 
+1. **Login, Signup or Just Download DMG Installer.** As Fig. 2-2 shows, you are given the option to log
+into your existing Oracle Web account, create one, or if you prefer not to make that decision at this
+time, you may click on the **No thanks, just start my download** link.
+
 ---
 
 [Return to Wiki Home](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/wiki)
