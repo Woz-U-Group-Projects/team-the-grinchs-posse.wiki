@@ -71,11 +71,16 @@ System Startup.**
 ![System Service dialog box](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/blob/72e4abd51b6d57f20ffe8b108173e301b0a2ddde/Screen%20Shot%202019-04-07%20at%203.40.02%20PM.png)
 **Fig. 6: Decide Whether MySQL will launch at system startup**
 
-6. The next dialog box, shown in Fig. 7, lists many options for applying the configuration for the MySQL
+6. The next dialog box, shown in Fig. 7, is where you apply the configuration for the MySQL
 installation. None of the radio buttons need be selected. You can simply click on the **Execute** button.
 
 ![Apply MySQL configuration.](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/blob/5b4de09848b8740e7c37371218350beb3a27087a/Screen%20Shot%202019-04-07%20at%208.14.58%20PM.png)
 **Fig. 7:  Apply MySQL configuration**
+
+7. As seen in Fig. 8 below, after you press the **Execute** button, the installer proceeds through all
+the steps of the configuration button, and finally you should click the **Finish** button shown below.
+
+
 
 ---
 
