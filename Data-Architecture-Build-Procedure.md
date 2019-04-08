@@ -15,6 +15,8 @@ has a new authentication protocol based on SSH that it does not support, special
 the **MySQL** installer to use the older **MySQL** native authentication protocol. I will cover installation
 on both **Windows** and **MacOS** due to our heterogenous development environment.
 
+If you are using a Mac, you can skip to Section II, which explains installation on a Mac.
+
 #### How to Install and Configure MySQL on Windows
 
 Head to the downloads page for the current Community Edition Server for Windows:
@@ -108,6 +110,9 @@ along with the rest of the selected installation options.
 
 Fig.11 below shows login to a MySQL session using the new MySQL Shell on MacOS. The appearance of the shell
 will be quite similar on Windows.
+
+![MySQL Shell showing login.](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/blob/fbd350405f31e5894aa4bca7a21f6135ea2b018d/Screen%20Shot%202019-04-08%20at%2012.08.16%20AM.png)
+**Fig. 11: MySQL Shell login and switch from JS to SQL mode**
 
 ---
 
