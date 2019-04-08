@@ -164,5 +164,5 @@ the installation.
 
 ---
 
-[Proceed to Step 2]()
+[Proceed to Step 2]() | 
 [Return to Wiki Home](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/wiki)
