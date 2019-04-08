@@ -4,7 +4,10 @@
 
 The data architecture for this project went through no less than 7 iterations, as flaws were ironed out.
 Because the procedure involves multiple technologies and layers of complexity, I thought it wise to
-document the process I followed here for the rest of the team.
+document the process I followed here for the rest of the team. Installing MySQL&apos;s most recent
+release is Step 1. Here I document how to install the server on Windows and MacOS. Unix and Linux variants
+of the server would have similar install processes, but are beyond the scope of this documentation, as there
+are plenty of excellent tutorials covering install procedures for these platforms.
 
 ---
 
