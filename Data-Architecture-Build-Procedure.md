@@ -144,6 +144,12 @@ PKG file to launch the installer package.
 ![MacOS PKG Installer for MySQL](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/blob/4ed122a19dc1215a251821ccc650f45ae04dc8a6/Screen%20Shot%202019-04-08%20at%2012.55.24%20AM.png)
 **Fig. 2-3: Double Click PKG Installer to launch MySQL Installer**
 
+3. **Click Continue to Check if Install is Possible.** Click the continue button shown in Fig. 2-4, and
+the installer will check that MySQL can be installed on your system.
+
+![Click on Check to continue.](Screen%20Shot%202019-04-08%20at%206.19.05%20PM.png)
+**Fig. 2-4: Click Check to continue**
+
 ---
 
 [Return to Wiki Home](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/wiki)
