@@ -118,7 +118,7 @@ will be quite similar on Windows.
 
 Head to the downloads page for the current Community Edition Server for MacOS:
 
-[Version 8.x MacOS DMG Installer](https://dev.mysql.com/downloads/mysql/)
+[Version 8.x MacOS DMG Installer](https://dev.mysql.com/downloads/mysql/)  
 **NOTE: The web site will automatically detect that you are using MacOS and select that for you in
 the dropdown menu as shown in Fig. 12.**
 
