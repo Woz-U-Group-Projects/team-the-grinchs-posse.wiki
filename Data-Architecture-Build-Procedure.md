@@ -83,10 +83,18 @@ the steps of the configuration button, and finally you should click the **Finish
 ![Click the Finish button.](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/blob/510db2fda12569875cafe52905af707e4962ccf8/Screen%20Shot%202019-04-07%20at%2010.07.46%20PM.png)
 **Fig. 8: Click the Finish button**
 
-8. In the next dialog, as shown in Fig.  9, you should click the **Next** button.
+8. In the next dialog, as shown in Fig. 9, you should click the **Next** button.
 
 ![Dialog box with NEXT button.](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/blob/ce0608ba2adf1fb1d0cf9a5e14199a6d60b40e65/Screen%20Shot%202019-04-07%20at%2010.15.13%20PM.png)
 **Fig. 9: Click the Next Button**
+
+9. The final dialog box, shown in Fig. 10, gives you the option to launch the MySQL Workbench, if you
+selected it for install during the installation process. If you don't wish to launch the Workbench,
+simply deselect the checkbox for that option. Finally, click the Finish button, which completes the
+installation of the MySQL Engine.
+
+![Click the Finish button.](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/blob/d615d7ea8128612d756dc7d404adfbcc7d2349f3/Screen%20Shot%202019-04-07%20at%2011.35.30%20PM.png)
+**Fig. 10: Click the Finish Button**
 
 ---
 
