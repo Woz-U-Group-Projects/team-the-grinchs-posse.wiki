@@ -153,6 +153,13 @@ the installer will check that MySQL can be installed on your system.
 ![Click on Check to continue.](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/blob/c35a1513aee959282daae329053e2acfea69e7ce/Screen%20Shot%202019-04-08%20at%206.19.05%20PM.png)
 **Fig. 2-4: Click Check to continue**
 
+4. **Click Install.** After a couple of confirmation dialog boxes that ask you to agree to the license,
+you will be presented with the dialog box below in Fig. 2-5, where you click the Install button to begin
+the installation.
+
+![Screenshot of Install dialog box.](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/blob/b1ae1f2be0e39fd3299e8d93b06703ddf1627d96/Screen%20Shot%202019-04-08%20at%206.26.58%20PM.png)
+**Fig. 2-5: Click the Install button**
+
 ---
 
 [Return to Wiki Home](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/wiki)
