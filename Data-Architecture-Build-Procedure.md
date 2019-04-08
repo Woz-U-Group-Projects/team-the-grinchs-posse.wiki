@@ -8,7 +8,7 @@ document the process I followed here for the rest of the team.
 
 ---
 
-### Installation of MySQL RDBMS Server Engine
+### I. Installation of MySQL RDBMS Server Engine
 
 Because we are using the **Sequelize ORM** for object relational modeling of the database, and **MySQL v8.x**
 has a new authentication protocol based on SSH that it does not support, special care is needed to tell
@@ -83,7 +83,10 @@ the steps of the configuration button, and finally you should click the **Finish
 ![Click the Finish button.](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/blob/510db2fda12569875cafe52905af707e4962ccf8/Screen%20Shot%202019-04-07%20at%2010.07.46%20PM.png)
 **Fig. 8: Click the Finish button**
 
+8. In the next dialog, as shown in Fig.  9, you should click the **Next** button.
+
 ![Dialog box with NEXT button.](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/blob/ce0608ba2adf1fb1d0cf9a5e14199a6d60b40e65/Screen%20Shot%202019-04-07%20at%2010.15.13%20PM.png)
+**Fig. 9: Click the Next Button**
 
 ---
 
