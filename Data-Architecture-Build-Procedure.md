@@ -147,7 +147,7 @@ PKG file to launch the installer package.
 3. **Click Continue to Check if Install is Possible.** Click the continue button shown in Fig. 2-4, and
 the installer will check that MySQL can be installed on your system.
 
-![Click on Check to continue.](Screen%20Shot%202019-04-08%20at%206.19.05%20PM.png)
+![Click on Check to continue.](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/blob/c35a1513aee959282daae329053e2acfea69e7ce/Screen%20Shot%202019-04-08%20at%206.19.05%20PM.png)
 **Fig. 2-4: Click Check to continue**
 
 ---
