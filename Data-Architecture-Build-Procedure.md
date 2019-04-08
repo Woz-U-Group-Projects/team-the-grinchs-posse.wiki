@@ -122,7 +122,8 @@ Head to the downloads page for the current Community Edition Server for MacOS:
 will automatically detect that you are using MacOS and select that for you in the dropdown menu
 as shown in Fig. 12.**
 
-
+![MacOS DMG Installer Selection Screen](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/blob/81c57438d0d7c9bde69c552388c660ad8dca7b74/Screen%20Shot%202019-04-08%20at%2012.22.58%20AM.png)
+**Fig. 12: Choose MacOS installation for MySQL**
 
 ---
 
