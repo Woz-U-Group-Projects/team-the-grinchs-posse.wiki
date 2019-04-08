@@ -136,6 +136,13 @@ Fig. 2-2.
 into your existing Oracle Web account, create one, or if you prefer not to make that decision at this
 time, you may click on the **No thanks, just start my download** link.
 
+2. **Double Click DMG Installer, then Double Click Install Package.** You will find the DMG archive
+Installer in your *Downloads* folder. Once you have double clicked this, your archive will be
+verified and you will see the folder with the PKG installer shown in Fig 2-2 below. Double Click the
+PKG file to launch the installer package.
+
+
+
 ---
 
 [Return to Wiki Home](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/wiki)
