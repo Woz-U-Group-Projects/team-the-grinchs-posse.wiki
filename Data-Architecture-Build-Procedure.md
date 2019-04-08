@@ -83,6 +83,8 @@ the steps of the configuration button, and finally you should click the **Finish
 ![Click the Finish button.](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/blob/510db2fda12569875cafe52905af707e4962ccf8/Screen%20Shot%202019-04-07%20at%2010.07.46%20PM.png)
 **Fig. 8: Click the Finish button**
 
+![Dialog box with NEXT button.](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/blob/ce0608ba2adf1fb1d0cf9a5e14199a6d60b40e65/Screen%20Shot%202019-04-07%20at%2010.15.13%20PM.png)
+
 ---
 
 [Return to Wiki Home](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/wiki)
