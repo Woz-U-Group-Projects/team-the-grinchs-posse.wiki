@@ -96,6 +96,19 @@ installation of the MySQL Engine.
 ![Click the Finish button.](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/blob/d615d7ea8128612d756dc7d404adfbcc7d2349f3/Screen%20Shot%202019-04-07%20at%2011.35.30%20PM.png)
 **Fig. 10: Click the Finish Button**
 
+##### Optional But Highly Recommended: Install MySQL Shell
+
+The new MySQL Shell is a versatile replacement for the CLI. The shell, is, itself, a CLI, but a far more
+feature-rich CLI, including support for JSON-based interaction with MySQL data, integration with NoSQL
+document-based data such as that found in MongoDB, effectively giving the best of both worlds of
+relational database tables and document-based data models.
+
+On Windows, installation of the Shell is an option at install time and if selected, will be installed
+along with the rest of the selected installation options.
+
+Fig.11 below shows login to a MySQL session using the new MySQL Shell on MacOS. The appearance of the shell
+will be quite similar on Windows.
+
 ---
 
 [Return to Wiki Home](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/wiki)
