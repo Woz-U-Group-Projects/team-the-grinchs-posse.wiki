@@ -138,10 +138,11 @@ time, you may click on the **No thanks, just start my download** link.
 
 2. **Double Click DMG Installer, then Double Click Install Package.** You will find the DMG archive
 Installer in your *Downloads* folder. Once you have double clicked this, your archive will be
-verified and you will see the folder with the PKG installer shown in Fig 2-2 below. Double Click the
+verified and you will see the folder with the PKG installer shown in Fig 2-3 below. Double Click the
 PKG file to launch the installer package.
 
-
+![MacOS PKG Installer for MySQL](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/blob/4ed122a19dc1215a251821ccc650f45ae04dc8a6/Screen%20Shot%202019-04-08%20at%2012.55.24%20AM.png)
+**Fig. 2-3: Double Click PKG Installer to launch MySQL Installer**
 
 ---
 
