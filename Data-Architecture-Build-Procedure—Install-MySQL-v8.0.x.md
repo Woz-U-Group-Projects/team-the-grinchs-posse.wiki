@@ -165,7 +165,7 @@ the installation.
 After clicking Install, you will see the progress indicator shown in Fig. 2-6 below.
 
 ![Preparing to Install](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/blob/d3dda3e8bee0d79bd9597538889d4d990d0d8f04/Screen%20Shot%202019-04-08%20at%206.48.53%20PM.png)
-**Fig. 2-6: Preparing to Install&hellips;**
+**Fig. 2-6: Preparing to Install&hellip;**
 
 ---
 
