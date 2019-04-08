@@ -1,4 +1,4 @@
-## Procedure Followed to Build Project Data Store
+## Step 1: Install MySQL v8.0.x
 
 **by Robert Hieger**
 
