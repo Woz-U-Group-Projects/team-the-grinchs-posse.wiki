@@ -99,7 +99,7 @@ installation of the MySQL Engine.
 ##### Optional But Highly Recommended: Install MySQL Shell
 
 The new MySQL Shell is a versatile replacement for the CLI. The shell, is, itself, a CLI, but a far more
-feature-rich CLI, including support for JSON-based interaction with MySQL data, integration with NoSQL
+feature-rich CLI, including support for JavaScript-based interaction with MySQL data, integration with NoSQL
 document-based data such as that found in MongoDB, effectively giving the best of both worlds of
 relational database tables and document-based data models.
 
