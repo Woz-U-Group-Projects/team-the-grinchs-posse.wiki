@@ -72,7 +72,7 @@ System Startup.**
 **Fig. 6: Decide Whether MySQL will launch at system startup**
 
 6. The next dialog box, shown in Fig. 7, lists many options for applying the configuration for the MySQL
-installation. None of the radio buttons need be selected. You can simply click on the *Apply* button.
+installation. None of the radio buttons need be selected. You can simply click on the **Execute** button.
 
 ![Apply MySQL configuration.](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/blob/5b4de09848b8740e7c37371218350beb3a27087a/Screen%20Shot%202019-04-07%20at%208.14.58%20PM.png)
 **Fig. 7:  Apply MySQL configuration**
