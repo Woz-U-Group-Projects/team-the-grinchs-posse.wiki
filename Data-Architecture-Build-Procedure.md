@@ -114,7 +114,7 @@ will be quite similar on Windows.
 ![MySQL Shell showing login.](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/blob/fbd350405f31e5894aa4bca7a21f6135ea2b018d/Screen%20Shot%202019-04-08%20at%2012.08.16%20AM.png)
 **Fig. 11: MySQL Shell login and switch from JS to SQL mode**
 
-#### II. How to Install and Configure MySQL Server Engine on MacOS
+#### How to Install and Configure MySQL Server Engine on MacOS
 
 
 
