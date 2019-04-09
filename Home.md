@@ -8,7 +8,7 @@ brainstorm a more catchy title before we demo the project.
 As we progress, we will document how the app is constructed, any informative articles or tutorials
 that we found useful in realizing the project, etc.
 
-To begin with, it is important to post these documents which help to clarify the project:
+## Installing the RDBMS (Relational Database Management System), Dependencies and Building the Database
 
 ### [Project Proposal](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/wiki/Project-Proposal)
 
