@@ -1,2 +1,2 @@
-## Installing Necessary Dependencies to Build and Maintain Data Store
+## Installing Dependencies to Build and Maintain Data Store
 
