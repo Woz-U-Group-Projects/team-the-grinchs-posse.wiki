@@ -1,6 +1,9 @@
 ## Installing Dependencies to Build and Maintain Data Store
 
-### by Robert Hieger
+**by Robert Hieger**
+
+In theory, all back-end dependencies, including those associated with building and maintaining the
+**giftWishes** database, are found in the **package.json** file.
 
 ---
 
