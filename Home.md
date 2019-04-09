@@ -18,6 +18,8 @@ To begin with, it is important to post these documents which help to clarify the
 
 ### [Data Architecture&mdash;Step 1: Install MySQL v8.0.x](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/wiki/Data-Architecture-Build-Procedure%E2%80%94Install-MySQL-v8.0.x)
 
+### [Data Architecture&mdash;Step 2: Install Dependencies]()
+
 ---
 
 [Return to Repository Index](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse)
