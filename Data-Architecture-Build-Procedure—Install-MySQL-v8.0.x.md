@@ -177,6 +177,8 @@ the MySQL server to your Mac.
 ![Enter Password and click Install Software](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/blob/1d51c72b8372e072b273009f8cca9f4a849449e8/Screen%20Shot%202019-04-08%20at%207.22.04%20PM.png)
 **Fig. 2-7: Enter password and click Install Software**
 
+After you click **Install Software**, you will eventually see the progress indicator shown in Fig. 2-8.
+
 ---
 
 [Proceed to Step 2]() | 
