@@ -190,6 +190,12 @@ Figure below.** Then click the next button to proceed to the **Next** dialog box
 ![Configuration dialog box](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/blob/e403bdfd3c345f197c54da41074ce91f3a5f3822/Screen%20Shot%202019-04-08%20at%2010.35.42%20PM.png)
 **Fig. 2-9: Choose configuration options**
 
+7. **Enter Password for Root User.** As shown in Fig. 2-10, enter the password of your choice, then
+click the **Finish** button.
+
+![Enter Password for Root User](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/blob/3daad152020a8b0c02c4406183d6360064bbe597/Screen%20Shot%202019-04-09%20at%2012.02.12%20AM.png) 
+**Fig. 2-10: Enter password for root user**
+
 ---
 
 [Proceed to Step 2]() | 
