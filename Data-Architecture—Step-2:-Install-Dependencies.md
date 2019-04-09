@@ -8,8 +8,11 @@ In theory, all back-end dependencies, including those associated with building a
 ![package.json file](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/blob/4a73149b7618a8373f9b45e80e2ab58d8cc0cf17/Screen%20Shot%202019-04-09%20at%2011.51.54%20AM.png)
 **Fig. 1: Contents of package.json**
 
-As a result, all that is necessary is to navigate to the project root directory, `team-the-grinchs-posse/`,
-then, in **Visual Studio Code**&apos;s terminal window, run `npm install` as shown in Fig. 2.
+As a result, all that is necessary is to navigate to the project root directory:
+
+**team-the-grinchs-posse/**
+
+Then, in **Visual Studio Code**&apos;s terminal window, run `npm install` as shown in Fig. 2.
 
 
 ---
