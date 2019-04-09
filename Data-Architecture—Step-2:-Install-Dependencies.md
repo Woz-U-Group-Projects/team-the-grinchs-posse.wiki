@@ -5,7 +5,8 @@
 In theory, all back-end dependencies, including those associated with building and maintaining the
 **giftWishes** database, are found in the **package.json** file, as shown in Fig. 1.
 
-
+![package.json file](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/blob/4a73149b7618a8373f9b45e80e2ab58d8cc0cf17/Screen%20Shot%202019-04-09%20at%2011.51.54%20AM.png)
+**Fig. 1: Contents of package.json**
 
 ---
 
