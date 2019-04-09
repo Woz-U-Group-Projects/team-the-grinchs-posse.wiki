@@ -203,6 +203,11 @@ to authorize, and click the **OK** button.
 ![Installer wants to make changes.](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/blob/b83c67bdd4cd40fc71424361dd89858faa81832e/Screen%20Shot%202019-04-09%20at%2012.41.35%20AM.png)
 **Fig. 2-11: Installer wants to make changes.**
 
+After you click the **OK** button, you will see the dialog with the progress indicator shown
+in Fig. 2-12.
+
+
+
 ---
 
 [Proceed to Step 2]() | 
