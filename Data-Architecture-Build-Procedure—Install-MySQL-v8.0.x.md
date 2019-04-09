@@ -209,6 +209,13 @@ in Fig. 2-12.
 ![Configuration Progress Indicator.](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/blob/fd61d293dcf140fa500efe342e6e264aca77757c/Screen%20Shot%202019-04-09%20at%2012.49.05%20AM.png)
 **Fig 2-12: Performing initial database setup&hellip;**
 
+9. **Click Close Button.** If you encounter no errors, when the database setup completes, you will see
+the dialog in Fig. 2-13, which informs you that the installation completed successfully. You may then
+click the **Close** button.
+
+![Click Close Button](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/blob/020f9c5f09d13ba3b857527ef69fade4d98dc643/Screen%20Shot%202019-04-09%20at%2012.56.07%20AM.png)
+**Fig. 2-13: Click Close button**
+
 ---
 
 [Proceed to Step 2]() | 
