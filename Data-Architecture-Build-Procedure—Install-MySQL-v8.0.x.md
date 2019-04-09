@@ -184,7 +184,7 @@ After you click **Install Software**, you will eventually see the progress indic
 
 6. **Select Use Legacy Password Encryption.** Upon completion of installation, you will see the dialog
 box shown in Fig. 2-9. **This is the most important step of the installation. In order for MySQL 8.0.x
-to work with Sequelize, you _must_ select the Use Legacy Password Encryption, unlike shown in the
+to work with Sequelize, you _must_ select the Use Legacy Password Encryption, _unlike_ shown in the
 Figure below.**
 
 ![Configuration dialog box](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/blob/e403bdfd3c345f197c54da41074ce91f3a5f3822/Screen%20Shot%202019-04-08%20at%2010.35.42%20PM.png)
