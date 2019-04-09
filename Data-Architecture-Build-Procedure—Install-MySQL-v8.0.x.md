@@ -206,7 +206,8 @@ to authorize, and click the **OK** button.
 After you click the **OK** button, you will see the dialog with the progress indicator shown
 in Fig. 2-12.
 
-
+![Configuration Progress Indicator.](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/blob/fd61d293dcf140fa500efe342e6e264aca77757c/Screen%20Shot%202019-04-09%20at%2012.49.05%20AM.png)
+**Fig 2-12: Performing initial database setup&hellip;**
 
 ---
 
