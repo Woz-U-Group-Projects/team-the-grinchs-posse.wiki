@@ -20,8 +20,6 @@ on both **Windows** and **MacOS** due to our heterogenous development environmen
 
 If you are using a Mac, you can skip to Section II, which explains installation on a Mac.
 
-#### How to Install and Configure MySQL on Windows
-
 Head to the downloads page for the current Community Edition Server for Windows:
 
 [Version 8.x Windows Installer](https://dev.mysql.com/downloads/windows/installer/8.0.html)
