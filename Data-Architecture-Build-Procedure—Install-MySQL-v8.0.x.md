@@ -18,7 +18,9 @@ has a new authentication protocol based on SSH that it does not support, special
 the **MySQL** installer to use the older **MySQL** native authentication protocol. I will cover installation
 on both **Windows** and **MacOS** due to our heterogenous development environment.
 
-If you are using a Mac, you can skip to Section II, which explains installation on a Mac.
+**If you are using a Mac, you can skip to
+[Section II](#ii-how-to-install-and-configure-mysql-server-engine-on-macos), which explains installation
+on a Mac.**
 
 Head to the downloads page for the current Community Edition Server for Windows:
 
