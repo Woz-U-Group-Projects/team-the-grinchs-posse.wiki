@@ -170,6 +170,12 @@ After clicking Install, you will see the progress indicator shown in Fig. 2-6 be
 ![Preparing to Install](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/blob/d3dda3e8bee0d79bd9597538889d4d990d0d8f04/Screen%20Shot%202019-04-08%20at%206.48.53%20PM.png)
 **Fig. 2-6: Preparing to Install&hellip;**
 
+5. **Enter your password.** Your user name should appear in the dialog box as shown in Fig. 2-7. You should
+enter your password and click the **Install Software** button. The installer will then commence install of
+the MySQL server to your Mac.
+
+
+
 ---
 
 [Proceed to Step 2]() | 
