@@ -1,4 +1,4 @@
-## Step 1: Install MySQL v8.0.x
+## Install MySQL v8.0.x
 
 **by Robert Hieger**
 
