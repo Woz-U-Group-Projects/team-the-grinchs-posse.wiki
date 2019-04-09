@@ -162,6 +162,9 @@ the installation.
 ![Screenshot of Install dialog box.](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/blob/b1ae1f2be0e39fd3299e8d93b06703ddf1627d96/Screen%20Shot%202019-04-08%20at%206.26.58%20PM.png)
 **Fig. 2-5: Click the Install button**
 
+**NOTE:** From this point forward, because I already have MySQL installed on my machine, I have used
+screen shots from this [video tutorial](https://www.youtube.com/watch?v=GCgkEHrMnaE).
+
 After clicking Install, you will see the progress indicator shown in Fig. 2-6 below.
 
 ![Preparing to Install](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/blob/d3dda3e8bee0d79bd9597538889d4d990d0d8f04/Screen%20Shot%202019-04-08%20at%206.48.53%20PM.png)
