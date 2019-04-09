@@ -11,7 +11,7 @@ are plenty of excellent tutorials covering install procedures for these platform
 
 ---
 
-### I. Installation of MySQL RDBMS Server Engine
+### I. How to Install and Configure MySQL Server Engine on Windows
 
 Because we are using the **Sequelize ORM** for object relational modeling of the database, and **MySQL v8.x**
 has a new authentication protocol based on SSH that it does not support, special care is needed to tell
