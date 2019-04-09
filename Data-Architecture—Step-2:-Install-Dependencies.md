@@ -14,7 +14,8 @@ As a result, all that is necessary is to navigate to the project root directory:
 
 Then, in **Visual Studio Code**&apos;s terminal window, run `npm install` as shown in Fig. 2.
 
-
+![Run npm install](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/blob/21336ea15dba8d1fb210577e1ad7d63af71839e3/Screen%20Shot%202019-04-09%20at%2011.59.12%20AM.png)
+**Fig. 2: Run `npm install` in project root**
 ---
 
 [Go Back to Step 1](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/wiki/Data-Architecture%E2%80%94Step-1:-Install-MySQL-v8.0.x) | [Proceed to Step 3]() |
