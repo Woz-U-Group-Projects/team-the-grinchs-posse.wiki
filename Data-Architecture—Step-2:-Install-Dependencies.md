@@ -1,5 +1,7 @@
 ## Installing Dependencies to Build and Maintain Data Store
 
+### by Robert Hieger
+
 ---
 
 [Proceed to Step 3]() |
