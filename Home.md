@@ -20,7 +20,7 @@ that we found useful in realizing the project, etc.
 
 ### [Data Architecture&mdash;Step 2: Install Dependencies](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/wiki/Data-Architecture%E2%80%94Step-2:-Install-Dependencies)
 
-### [Data Architecture&mdash;Step 3:  Build giftWishes Database](https://github.com/Woz-U-Group-Project/team-the-grnchs-posse/wiki/Data-Architecture%E2%80%94Step-3:-Build-giftWishes-Database)
+### [Data Architecture&mdash;Step 3:  Build giftWishes Database](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/wiki/Data-Architecture%E2%80%94Step-3:-Build-giftWishes-Database)
 
 ---
 
