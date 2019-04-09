@@ -225,6 +225,18 @@ downloaded again, click the **Move to Trash** button.
 
 **You have now successfully installed MySQL Server v8.0.x.**
 
+#### Optional But Highly Recommended Install&mdash;MySQL Shell
+
+On MacOS, the **MySQL Shell** is a separate DMG installer, which may be found
+[here](https://dev.mysql.com/downloads/shell/). The install process is roughly
+the same as for the MySQL Server.
+
+Exploration of how the MySQL Shell works is beyond the scope of this documentation. If you
+are interested in using it, there are numerous tutorials on the web which can bring you up
+to speed on the basics.
+
+**You can now click the link below to proceed to Step 2.**
+
 ---
 
 [Proceed to Step 2]() | 
