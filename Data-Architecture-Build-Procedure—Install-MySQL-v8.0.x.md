@@ -216,6 +216,15 @@ click the **Close** button.
 ![Click Close Button](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/blob/020f9c5f09d13ba3b857527ef69fade4d98dc643/Screen%20Shot%202019-04-09%20at%2012.56.07%20AM.png)
 **Fig. 2-13: Click Close button**
 
+10. **Click Move to Trash.** You will next see the dialog box in Fig. 2-14, that gives you the option
+to move the installer to the trash. As you are not likely to need it again and it can always be
+downloaded again, click the **Move to Trash** button.
+
+![Move to trash dialog box.](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/blob/020f9c5f09d13ba3b857527ef69fade4d98dc643/Screen%20Shot%202019-04-09%20at%2012.56.07%20AM.png)
+**Fig. 2-14: Move to trash**
+
+**You have now successfully installed MySQL Server v8.0.x.**
+
 ---
 
 [Proceed to Step 2]() | 
