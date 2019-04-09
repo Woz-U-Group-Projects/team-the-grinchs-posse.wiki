@@ -196,6 +196,13 @@ click the **Finish** button.
 ![Enter Password for Root User](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/blob/3daad152020a8b0c02c4406183d6360064bbe597/Screen%20Shot%202019-04-09%20at%2012.02.12%20AM.png) 
 **Fig. 2-10: Enter password for root user**
 
+8. **Enter Password to Authorize System Changes.** The next dialog box, shown in Fig. 2-11, informs you
+that the installer wants to make changes, and asks for your password. Enter your MacOS user password
+to authorize, and click the **OK** button.
+
+![Installer wants to make changes.](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/blob/b83c67bdd4cd40fc71424361dd89858faa81832e/Screen%20Shot%202019-04-09%20at%2012.41.35%20AM.png)
+**Fig. 2-11: Installer wants to make changes.**
+
 ---
 
 [Proceed to Step 2]() | 
