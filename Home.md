@@ -20,6 +20,8 @@ To begin with, it is important to post these documents which help to clarify the
 
 ### [Data Architecture&mdash;Step 2: Install Dependencies](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/wiki/Data-Architecture%E2%80%94Step-2:-Install-Dependencies)
 
+### [Data Architecture&mdash;Step 3:  Build giftWishes Database]()
+
 ---
 
 [Return to Repository Index](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse)
