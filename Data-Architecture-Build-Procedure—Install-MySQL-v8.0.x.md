@@ -179,6 +179,9 @@ the MySQL server to your Mac.
 
 After you click **Install Software**, you will eventually see the progress indicator shown in Fig. 2-8.
 
+![Writing files...](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/blob/85e29db7b6e3b7d7932609514d2a9cda8684ecec/Screen%20Shot%202019-04-08%20at%2010.26.06%20PM.png)
+**Fig. 2-8: Writing files&hellip;**
+
 ---
 
 [Proceed to Step 2]() | 
