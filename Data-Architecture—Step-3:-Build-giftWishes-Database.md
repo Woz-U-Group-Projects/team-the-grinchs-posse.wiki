@@ -7,9 +7,16 @@ As of right now, all the code that is needed to generate the database is in plac
 All system dependencies should have been installed in the step on the previous page when you ran
 `npm install`. However, one dependency _still_ needs to be installed. We have to add the **makemigration**
 package, which has a more sophisticated algorithm, according to Ammon, than that provided by **Sequelize**
-on its own. To install **makemigration**, run the following command in the **VSC** terminal window:
+on its own.
+
+1. **Install makemigration.** To install **makemigration**, run the following command in the **VSC**
+terminal window:
 
 `npm install makemigration`
+
+2. **Adjust the config.json file.** Right now, the **config.json** style is configured as shown in Fig. 1.
+
+
 
 ---
 
