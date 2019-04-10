@@ -16,7 +16,7 @@ terminal window:
 
 2. **Adjust the config.json file.** Right now, the **config.json** style is configured as shown in Fig. 1.
 
-
+![config.json screenshot](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/blob/855ba02d66d92421398d8d86d786c32353aaf2c0/Screen%20Shot%202019-04-10%20at%205.22.23%20PM.png)
 
 ---
 
