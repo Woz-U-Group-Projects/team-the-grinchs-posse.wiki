@@ -2,7 +2,9 @@
 
 **by Robert Hieger**
 
-Placeholder text.
+As of right now, all the code that is needed to generate the database is in place, but so it is comprehensible what steps I took, I will attempt to outline here the whole process, at least briefly.
+
+All system dependencies should have been installed with 
 
 ---
 
