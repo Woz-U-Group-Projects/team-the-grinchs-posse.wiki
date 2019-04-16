@@ -31,7 +31,8 @@ and **gifts** tables of which the database is comprised, but does not populate t
 data. To verify that the tables are made, in the **MySQL Shell**, you can run the **SHOW TABLES;** command
 as shown in Fig. 2 below.
 
-
+![SHOW TABLES;  run in MySQL Shell](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/blob/3fcc8d8b2b0640fdec64b8888e61dab53607b851/show-tables.png)
+**Fig. 2: Run SHOW TABLES; to verify that tables were built**
 
 ---
 
