@@ -26,6 +26,13 @@ contained in the **config.json** file.
 the three tables of which it is comprised. _Why does this work?_ It works because **Sequelize** reads the
 **config.json** file and finds that the name of the database is **giftWishes**.
 
+4. **Build database tables.** Next run `sequelize db:migrate`. This will create the **users**, **giftLists**
+and **gifts** tables of which the database is comprised, but does not populate them with any sample
+data. To verify that the tables are made, in the **MySQL Shell**, you can run the **SHOW TABLES;** command
+as shown in Fig. 2 below.
+
+
+
 ---
 
 [Go Back to Step 2](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/wiki/Data-Architecture%E2%80%94Step-2:-Install-Dependencies) |
