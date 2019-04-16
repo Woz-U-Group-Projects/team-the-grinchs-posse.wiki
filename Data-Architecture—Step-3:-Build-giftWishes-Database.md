@@ -22,8 +22,9 @@ You may wish, though it is certainly not required, to change the password found 
 to match your root password. If you do not, you will need to change your mySQL password to match the one
 contained in the **config.json** file.
 
-3. **Create the giftWishes database.** Run `npm db:create` to create the database that will contain
-the three tables of which it is comprised.
+3. **Create the giftWishes database.** Run `sequelize db:create` to create the database that will contain
+the three tables of which it is comprised. _Why does this work?_ It works because **Sequelize** reads the
+**config.json** file and finds that the name of the database is **giftWishes**.
 
 ---
 
