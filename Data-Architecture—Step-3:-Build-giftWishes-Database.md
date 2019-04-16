@@ -39,6 +39,11 @@ command. Additionally, there is a SequelizeMeta table. This contains metadata ab
 run by **Sequelize** and consists of only one column called **name**. This column holds the name of
 each migration file that has been run.
 
+5. **Populate tables with sample data.** Now, populate the three tables of the database with sample
+data specified in the seeder files present in the **seeders** folder. Run `npx sequelize db:seed:all`.
+Once this is done you will find that running **SELECT** commands on all three tables will show sample
+data that may be used for the application.
+
 ---
 
 [Go Back to Step 2](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/wiki/Data-Architecture%E2%80%94Step-2:-Install-Dependencies) |
