@@ -12,7 +12,7 @@ on its own.
 1. **Install makemigration.** To install **makemigration**, run the following command in the **VSC**
 terminal window:
 
-`npm install makemigration`
+`npm install -g sequelize-auto-migrations`
 
 2. **Adjust the config.json file.** Right now, the **config.json** style is configured as shown in Fig. 1.
 
