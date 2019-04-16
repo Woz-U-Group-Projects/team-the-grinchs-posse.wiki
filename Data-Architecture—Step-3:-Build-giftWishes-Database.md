@@ -18,7 +18,9 @@ terminal window:
 
 ![config.json screenshot](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/blob/855ba02d66d92421398d8d86d786c32353aaf2c0/Screen%20Shot%202019-04-10%20at%205.22.23%20PM.png)
 
-You may wish, though it is certainly not
+You may wish, though it is certainly not required, to change the password found in the **config.json** file
+to match your root password. If you do not, you will need to change your mySQL password to match the one
+contained in the **config.json** file.
 
 ---
 
