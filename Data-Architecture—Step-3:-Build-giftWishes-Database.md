@@ -34,6 +34,10 @@ as shown in Fig. 2 below.
 ![SHOW TABLES;  run in MySQL Shell](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/blob/3fcc8d8b2b0640fdec64b8888e61dab53607b851/show-tables.png)
 **Fig. 2: Run SHOW TABLES; to verify that tables were built**
 
+As you can see above, the three tables of the database have been built by the `sequelize db:migrate`
+command. Additionally, there is a SequelizeMeta table. This contains metadata about the migrations
+run by **Sequelize** and consists of only one column called **name**. This column holds the name of
+each migration file that has been run.
 ---
 
 [Go Back to Step 2](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/wiki/Data-Architecture%E2%80%94Step-2:-Install-Dependencies) |
