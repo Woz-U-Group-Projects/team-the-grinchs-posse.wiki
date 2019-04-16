@@ -22,6 +22,9 @@ You may wish, though it is certainly not required, to change the password found 
 to match your root password. If you do not, you will need to change your mySQL password to match the one
 contained in the **config.json** file.
 
+3. **Create the giftWishes database.** Run `npm db:create` to create the database that will contain
+the three tables of which it is comprised.
+
 ---
 
 [Go Back to Step 2](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/wiki/Data-Architecture%E2%80%94Step-2:-Install-Dependencies) |
