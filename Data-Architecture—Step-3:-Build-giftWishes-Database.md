@@ -38,6 +38,7 @@ As you can see above, the three tables of the database have been built by the `s
 command. Additionally, there is a SequelizeMeta table. This contains metadata about the migrations
 run by **Sequelize** and consists of only one column called **name**. This column holds the name of
 each migration file that has been run.
+
 ---
 
 [Go Back to Step 2](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/wiki/Data-Architecture%E2%80%94Step-2:-Install-Dependencies) |
